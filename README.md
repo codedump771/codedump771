@@ -1,12 +1,12 @@
 # Welcome to my profile.
----
+
 ## Who am I?
----
+
 I'm a full-time learner, passionate about coding and mathematics. 
 When not programming, I'm lifting weights at the gym.
----
+
 ## Programming languages
----
+
 ### I currently use:
 - C++
 - C
@@ -18,9 +18,9 @@ When not programming, I'm lifting weights at the gym.
 - Rust
 - Zig
 - OCaml
----
+
 ## Goals checklist
----
+
 Some goals I wanna accomplish some day. This is here mainly for motivation.
 - [ ] Start a blog
 - [ ] Start a YouTube channel
