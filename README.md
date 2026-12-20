@@ -21,6 +21,11 @@ I'm also trying to build more in public and thus I'm building a blog and maybe a
 - Currently doing the Spanish *Bachillerato de Ciencias*
 - I want to study software engineering afterwards
 
+## Currently working on: 
+
+- Becky: A C++ formatting library
+- Participating in Cosmo Hacks 2026 hackaton
+  
 ## Programming languages
 
 ### I currently use:
